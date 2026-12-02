@@ -2,6 +2,10 @@ You're really going to want to read this.
 
 ## Unreleased
 
+## 4.14.1 (2026-12-02)
+
+* Fix `HTTP_Exception_Expected` constructor to default message to empty string, not null
+
 
 ## 4.14.0 (2026-10-29)
 
